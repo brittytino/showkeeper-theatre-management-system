@@ -1,0 +1,16 @@
+services:
+  showkeeper:
+    build: .
+    container_name: showkeeper
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      # Set to 1 when a reverse proxy or tunnel sits in front (see README).
+      TRUST_PROXY: ${TRUST_PROXY:-}
+    volumes:
+      # The database, posters, flyers and trailers.
+      - theatre-data:/data
+    restart: unless-stopped
+
+volumes:
+  theatre-data:

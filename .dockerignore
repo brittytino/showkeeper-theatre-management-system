@@ -1,0 +1,10 @@
+.git
+.vercel
+node_modules
+dist
+dist-landing
+data
+landing
+tests
+.env*
+*.md

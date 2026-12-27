@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Showkeeper</title>
+    <meta name="description" content="Self-hosted software for cinemas: tickets, snacks and every display in the building, for single-screen and multi-screen theatres." />
+    <meta name="theme-color" content="#0c1f23" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="Showkeeper: one platform for the whole theatre" />
+    <meta property="og:description" content="Tickets, snacks and every display, running on your own computer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://divine-multiplex.vercel.app/hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip" href="#features">Skip the walkthrough</a>
+    <header class="top">
+      <a class="brand" href="#top"><svg viewBox="10 14 44 34" aria-hidden="true"><path d="M12 46V30h8v-9h8v-7h8v7h8v9h8v16z" fill="#a5d6ad"/><path d="M22 46V34h20v12z" fill="#0c1f23"/><path d="M25 46V37h14v9z" fill="#ff7d5e"/></svg>Showkeeper</a>
+      <nav aria-label="Main"><a href="#features">Features</a><a href="#questions">Questions</a><a class="btn small" href="#install">Install</a></nav>
+    </header>
+    <div id="stage" aria-hidden="true"></div>
+    <div id="veil" aria-hidden="true"></div>
+
+    <main id="top">
+      <div id="story">
+        <section class="stop"><div class="say hero">
+          <h1>One platform for the whole theatre</h1>
+          <p>Showkeeper sells the tickets, runs the snack bar and drives every display in the building. It lives on your own computer, for one screen or many.</p>
+          <p class="row"><a class="btn" href="#install">Install it free</a><a class="btn ghost" href="#displays">Walk inside</a></p>
+        </div></section>
+
+        <section class="stop" id="displays"><div class="say">
+          <h2>Every display follows one remote</h2>
+          <p>Open a web page on any TV, type its six-digit code, and choose what it shows: the lobby timetable, box office prices, a door sign, the menu, order numbers or your flyers.</p>
+          <p>Sell the last seat and every board says so. Need everyone’s attention? One message covers all of them.</p>
+        </div></section>
+
+        <section class="stop"><div class="say">
+          <h2>Sell at the window and online</h2>
+          <p>Guests book from their phones. Your staff sell from the till. Both see the same seats at the same moment, so a seat is never sold twice.</p>
+          <p>Cash, card and UPI at the counter, printed receipts, promo codes, loyalty points, and a QR ticket the usher scans at the door.</p>
+        </div></section>
+
+        <section class="stop"><div class="say">
+          <h2>Popcorn, drinks and the kitchen</h2>
+          <p>Add snacks to a booking, sell them at the counter, or let guests order to their seat during the film. The kitchen gets one clear queue.</p>
+          <p>Stock counts itself down. When the samosas run out, they leave the menu board, the website and the till together.</p>
+        </div></section>
+
+        <section class="stop"><div class="say">
+          <h2>Guests see the view before they book</h2>
+          <p>Draw your hall seat by seat, with aisles, balconies and wheelchair spaces. The booking page builds it in 3D, so people can look at the screen from the seat they’re choosing.</p>
+          <p class="row pick" role="group" aria-label="Try a seat"><button type="button" data-seat="B3" aria-pressed="false">Front, left</button><button type="button" data-seat="G10" aria-pressed="true">Middle</button><button type="button" data-seat="L17" aria-pressed="false">Back, right</button></p>
+        </div></section>
+
+        <section class="stop"><div class="say">
+          <h2>It runs on a computer you own</h2>
+          <p>One command on a mini PC in the projection room. Your bookings, customers and takings stay in a single file on that machine.</p>
+          <p>No subscription and no cloud account. If the internet drops, the tills, the kitchen and every display keep working on your own network.</p>
+        </div></section>
+
+        <section class="stop"><div class="say">
+          <h2>Start with one hall. Add more later</h2>
+          <p>A single-screen theatre gets a simpler setup with no screen menus in the way. When you build another hall, switch to multi-screen and carry on with the same data.</p>
+          <p class="row pick" role="group" aria-label="Number of screens"><button type="button" data-halls="1" aria-pressed="true">1 screen</button><button type="button" data-halls="3" aria-pressed="false">3 screens</button><button type="button" data-halls="6" aria-pressed="false">6 screens</button></p>
+        </div></section>
+      </div>
+
+      <section class="band mint" id="features">
+        <h2>What’s in the box</h2>
+        <div class="kit">
+          <div><h3>Tickets</h3><ul><li>Online booking with timed seat holds</li><li>Box office till with receipts</li><li>Prices by seat type, format and show</li><li>QR tickets, PDF and print</li><li>Cancellations and refund tracking</li></ul></div>
+          <div><h3>Food and drink</h3><ul><li>Menu, combos and photos</li><li>Counter till and kitchen queue</li><li>Order to seat</li><li>Stock counts and low-stock alerts</li><li>Pickup numbers on screen</li></ul></div>
+          <div><h3>Displays</h3><ul><li>Six live boards, landscape or portrait</li><li>Flyers, images and trailers in playlists</li><li>Start and end dates for each flyer</li><li>Emergency and notice broadcasts</li><li>Online and offline status</li></ul></div>
+          <div><h3>Programme</h3><ul><li>Schedule by day, repeat for weeks</li><li>Clashes caught, cleaning time kept free</li><li>Seat plan editor</li><li>Film posters and printed A4 flyers</li><li>Film details filled in from public databases</li></ul></div>
+          <div><h3>On the night</h3><ul><li>One board for every hall</li><li>Door check by camera or scanner</li><li>Cleaning status between shows</li><li>Alerts for stock and offline TVs</li><li>Private hire enquiries</li></ul></div>
+          <div><h3>Business</h3><ul><li>Takings, occupancy and best sellers</li><li>Spreadsheet export</li><li>Five staff roles</li><li>Promo codes and loyalty points</li><li>Activity log and one-click backup</li></ul></div>
+        </div>
+      </section>
+
+      <section class="band dusk" id="install">
+        <div class="two">
+          <div>
+            <h2>Open tonight</h2>
+            <p>You need a computer that stays on, with Docker installed. Get the code, start it, then open the address and follow three short steps.</p>
+            <p>Every TV, till and phone on the same network can then reach it at that computer’s address.</p>
+          </div>
+          <div class="codes">
+            <div class="code"><div><b>With Docker</b><button type="button" data-copy="c1">Copy</button></div><pre id="c1">git clone https://github.com/brittytino/showkeeper-theatre-management-system.git
+cd divine-multiplex
+docker compose up -d</pre></div>
+            <div class="code"><div><b>With Node.js 22.18 or newer</b><button type="button" data-copy="c2">Copy</button></div><pre id="c2">git clone https://github.com/brittytino/showkeeper-theatre-management-system.git
+cd divine-multiplex
+npm ci
+npm run build
+npm start</pre></div>
+            <p>Then open <strong>http://localhost:8080</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band coral" id="questions">
+        <h2>Before you ask</h2>
+        <div class="faq">
+          <details open><summary>What does it cost?</summary><p>Nothing. It is open source under the MIT licence. You supply the computer and the TVs.</p></details>
+          <details><summary>Which TVs work?</summary><p>Anything with a modern web browser: smart TVs, streaming sticks, tablets, or an old laptop behind a screen.</p></details>
+          <details><summary>Can it take card payments online?</summary><p>Not yet. Guests can reserve and pay at the box office, or pay by UPI with a QR code that your staff confirm. Card machines at the counter work as they do today; staff record the sale as card.</p></details>
+          <details><summary>How do customers reach it from home?</summary><p>Give the computer a web address with a tunnel or reverse proxy, with HTTPS. The guide in the repository covers both.</p></details>
+          <details><summary>Does it control the projector?</summary><p>No. It manages the business around the film: tickets, food, displays and staff.</p></details>
+          <details><summary>What if the computer fails?</summary><p>Download a backup from Settings, one file with everything but uploaded media. Put it on another computer with your media folder and carry on.</p></details>
+        </div>
+      </section>
+    </main>
+    <footer><span>Showkeeper</span><a href="https://github.com/brittytino/showkeeper-theatre-management-system">Source code</a><a href="#top">Back to the street</a></footer>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
